@@ -25,12 +25,12 @@ The front page, titled “THE WORLD IN ONE PAGE”, covers Friday
    in-laws of her murder; all three are jailed for life.
 5. Nepal starts handing flood victims' remains to families after the
    first DNA matches from the August disaster.
-6. Australia's Federal Court finds Woolworths' “Prices Dropped”
-   tickets on 266 products were not genuine discounts.
+6. Australia's Federal Court finds Woolworths misled shoppers with
+   its “Prices Dropped” discounts.
 
 A ticker adds the rest of the day: ex-Trump aide John Bolton is due
-to be sentenced in Maryland, and US senators vow to watch UAE aid to
-Sudan's RSF.
+to be sentenced in Maryland, and Philippine Vice-President Sara
+Duterte takes the stand for the first time in her impeachment trial.
 
 All stories as reported on Friday 4 December 2026, from wire reports.
 
